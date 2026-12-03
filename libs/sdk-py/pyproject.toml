@@ -30,10 +30,10 @@ test = [
     "pytest-watch",
 ]
 lint = [
-    "ruff==0.15.12",
+    "ruff==0.17.6",
     "codespell",
     "mypy==1.20.2",
-    "ty==0.0.33",
+    "ty==0.0.112",
     "starlette",
 ]
 dev = [
